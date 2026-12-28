@@ -4,17 +4,24 @@
 
 
 ## 下載
-- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.2/LightGuicai-0.1.2-mac.dmg)
-- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.2/LightGuicai-0.1.2-win.exe)
+- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.3/LightGuicai-0.1.3-mac.dmg)
+- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.3/LightGuicai-0.1.3-win.exe)
 
 
-## Mac 安裝
+## 更新方法
+這一版還要自己裝一次，**不用先解除安裝**，專案都會在。
+- Windows：雙擊新的安裝檔，會自己蓋掉舊版再打開。
+- Mac：先結束燈控鬼才，把新的拖進「應用程式」，按「取代」。
+
+之後每次進主頁會自己查新版，跳出來介紹改了什麼。按「更新」就會自己到這裡下載、核對、換好、重開。主頁右下角的版本號點開，可以看每一版改了什麼。
+
+## Mac 第一次安裝
 1. 打開下載的檔案，把「燈控鬼才」拖進「應用程式」
 2. 打開它，跳出警告先按「完成」
 3. 到「系統設定 → 隱私權與安全性」往下滑，按「強制打開」，輸入電腦密碼
 
 
-## Windows 安裝（Windows 10／11）
+## Windows 第一次安裝（Windows 10／11）
 1. 雙擊下載的檔案
 2. 跳出藍色警告，按「更多資訊 → 仍要執行」
 3. 會自己裝好、自己打開
@@ -27,8 +34,9 @@
 2. 裡面有一個示範專案，可以先玩玩看
 3. 「打開控制台」：點燈、調顏色和亮度、推桿、錄 Cue
 4. 「Time Code 設計」：在時間軸上排燈，拖中間是移動，拖邊邊是拉長縮短，會自動卡在節拍上
-5. 要做自己的：按「新專案」，再到「歌曲」加歌
-6. 做好按 Mac ⌘S／Windows Ctrl+S 存成專案檔，可以傳給別人接著做
+5. 「燈庫」放說明書加新燈，「場景」擺燈和 truss 先模擬
+6. 要做自己的：按「新專案」，再到「歌曲」加歌
+7. 做好按 Mac ⌘S／Windows Ctrl+S 存成專案檔，可以傳給別人接著做
 
 
 ## AI（可以不用）
@@ -39,4 +47,14 @@ Claude、ChatGPT、Gemini 選一家，到「AI」頁照三步接上自己的帳�
 不知道選哪家：有付 Claude 或 ChatGPT 月費就選那家，都沒有選 Gemini。不接也能用其他功能。
 
 不會用就看主頁下面的「使用說明」。
+
+
+## 回饋
+壞掉、不好用、想要新功能，都可以說。
+1. 先[登入 GitHub](https://github.com/login)，沒有帳號就[建一個免費的](https://github.com/signup)
+2. 在程式裡按「回饋」，寫好後按「到 GitHub 送出」；或直接到[這裡寫](https://github.com/zackwu1107/light-guicai/issues/new)
+
+那一頁是公開的，不要寫歌名、場地、人名。
+
 這是測試版，目前用來設計和看效果，不會真的送訊號開燈。
+
