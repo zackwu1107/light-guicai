@@ -4,8 +4,8 @@
 
 
 ## 下載
-- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.0/LightGuicai-0.1.0-mac.dmg)
-- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.0/LightGuicai-0.1.0-win.exe)
+- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.1/LightGuicai-0.1.1-mac.dmg)
+- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.1/LightGuicai-0.1.1-win.exe)
 
 
 ## Mac 安裝
