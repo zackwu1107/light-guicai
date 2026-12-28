@@ -4,8 +4,8 @@
 
 
 ## 下載
-- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.1/LightGuicai-0.1.1-mac.dmg)
-- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.1/LightGuicai-0.1.1-win.exe)
+- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.2/LightGuicai-0.1.2-mac.dmg)
+- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.2/LightGuicai-0.1.2-win.exe)
 
 
 ## Mac 安裝
@@ -32,7 +32,11 @@
 
 
 ## AI（可以不用）
-到「AI 連線」頁照三步登入自己的 Claude 帳號，就能用講的請它設計燈光。不接也能用其他功能。
+Claude、ChatGPT、Gemini 選一家，到「AI」頁照三步接上自己的帳號，每台電腦接一次就好。
+
+接好按右下角圓鈕，用講的：做燈、加歌、照說明書加燈具、檢查整場、教你怎麼用。
+
+不知道選哪家：有付 Claude 或 ChatGPT 月費就選那家，都沒有選 Gemini。不接也能用其他功能。
 
 不會用就看主頁下面的「使用說明」。
 這是測試版，目前用來設計和看效果，不會真的送訊號開燈。
