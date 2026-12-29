@@ -4,8 +4,8 @@
 
 
 ## 下載
-- [Mac 版（465 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.3.0/LightGuicai-0.3.0-mac.dmg)
-- [Windows 版（357 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.3.0/LightGuicai-0.3.0-win.exe)
+- [Mac 版（465 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.3.1/LightGuicai-0.3.1-mac.dmg)
+- [Windows 版（357 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.3.1/LightGuicai-0.3.1-win.exe)
 
 
 ## 更新方法
@@ -44,6 +44,8 @@
 Claude、ChatGPT、Gemini 選一家，到「AI」頁照三步接上自己的帳號，每台電腦接一次就好。
 
 接好按右下角圓鈕，用講的：做燈、加歌、照說明書加燈具、檢查整場、教你怎麼用。
+
+先按對話框上面的「筆記」，寫下這場的感覺、顏色、不要什麼，AI 每次做燈都會照著做。
 
 不知道選哪家：有付 Claude 或 ChatGPT 月費就選那家，都沒有選 Gemini。不接也能用其他功能。
 
