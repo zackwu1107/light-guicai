@@ -4,8 +4,8 @@
 
 
 ## 下載
-- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.6/LightGuicai-0.1.6-mac.dmg)
-- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.6/LightGuicai-0.1.6-win.exe)
+- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.7/LightGuicai-0.1.7-mac.dmg)
+- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.7/LightGuicai-0.1.7-win.exe)
 
 
 ## 更新方法
@@ -48,7 +48,7 @@ Claude、ChatGPT、Gemini 選一家，到「AI」頁照三步接上自己的帳�
 
 
 ## 回饋
-壞掉、不好用、想要新功能，都可以說。
+壞掉、不好用、想要新功能，都可以說。想自己改給我看，就用「開發者專區」。
 1. 先[登入 GitHub](https://github.com/login)，沒有帳號就[建一個免費的](https://github.com/signup)
 2. 在程式裡按「回饋」，寫好後按「到 GitHub 送出」；或直接到[這裡寫](https://github.com/zackwu1107/light-guicai/issues/new)
 
