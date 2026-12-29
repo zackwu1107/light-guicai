@@ -4,8 +4,8 @@
 
 
 ## 下載
-- [Mac 版（465 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.2.1/LightGuicai-0.2.1-mac.dmg)
-- [Windows 版（357 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.2.1/LightGuicai-0.2.1-win.exe)
+- [Mac 版（465 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.2.2/LightGuicai-0.2.2-mac.dmg)
+- [Windows 版（357 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.2.2/LightGuicai-0.2.2-win.exe)
 
 
 ## 更新方法
@@ -29,14 +29,14 @@
 ## 怎麼用
 1. 開場動畫播完按「開始」，左鍵連點兩下可以跳過
 2. 裡面有一個示範專案，可以先玩玩看
-3. 「打開控制台」：點燈、調顏色和亮度、推桿、錄 Cue
+3. 「打開控制台」：點燈、調顏色和亮度、推桿、錄 Cue。錄好的都收在「Cue 設計」
 4. 「Time Code 設計」：在時間軸上排燈，拖中間是移動，拖邊邊是拉長縮短，會自動卡在節拍上
 5. 「燈庫」放說明書加新燈，點開一款燈按「驗證」可以一步一步測；「場景」擺燈和 truss 先模擬
 6. 「輸出」：接網路轉 DMX 的盒子，直接讓燈亮
 7. 要做自己的：按「新專案」，再到「歌曲」加歌
 8. 想給別人看：在「Time Code 設計」按「輸出影片」，做成影片直接傳
 9. 和別人一起做：按「工作群」，用 Google 登入
-10. 看到喜歡的燈光：到「想法」頁記下來
+10. 看到喜歡的燈光：到「想法」頁記下來；別人公開分享的在「大家的」
 11. 做好按 Mac ⌘S／Windows Ctrl+S 存成專案檔，可以傳給別人接著做
 
 
@@ -51,11 +51,11 @@ Claude、ChatGPT、Gemini 選一家，到「AI」頁照三步接上自己的帳�
 
 
 ## 回饋
-壞掉、不好用、想要新功能，都可以說。想自己改給我看，就用「開發者專區」。
-1. 先[登入 GitHub](https://github.com/login)，沒有帳號就[建一個免費的](https://github.com/signup)
-2. 在程式裡按「回饋」，寫好後按「到 GitHub 送出」；或直接到[這裡寫](https://github.com/zackwu1107/light-guicai/issues/new)
+壞掉、不好用、想要新功能，都可以說。在程式裡按「回饋」，寫好直接送出，不用帳號。寫的內容只有作者看得到，在「我送過的」可以看處理到哪。
 
-那一頁是公開的，不要寫歌名、場地、人名。
+送不出去時，也可以[到 GitHub 寫](https://github.com/zackwu1107/light-guicai/issues/new)。那一頁是公開的，不要寫歌名、場地、人名。
+
+想自己改給我看，就用「開發者專區」。
 
 這是測試版。直接送到燈的功能還沒用真燈試過，請先測一顆。
 
