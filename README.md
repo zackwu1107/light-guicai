@@ -4,8 +4,8 @@
 
 
 ## 下載
-- [Mac 版（465 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.2.2/LightGuicai-0.2.2-mac.dmg)
-- [Windows 版（357 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.2.2/LightGuicai-0.2.2-win.exe)
+- [Mac 版（465 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.2.3/LightGuicai-0.2.3-mac.dmg)
+- [Windows 版（357 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.2.3/LightGuicai-0.2.3-win.exe)
 
 
 ## 更新方法
@@ -36,7 +36,7 @@
 7. 要做自己的：按「新專案」，再到「歌曲」加歌
 8. 想給別人看：在「Time Code 設計」按「輸出影片」，做成影片直接傳
 9. 和別人一起做：按「工作群」，用 Google 登入
-10. 看到喜歡的燈光：到「想法」頁記下來；別人公開分享的在「大家的」
+10. 看到喜歡的燈光：到「想法」頁記下來；別人公開分享的在「分享設計」
 11. 做好按 Mac ⌘S／Windows Ctrl+S 存成專案檔，可以傳給別人接著做
 
 
@@ -51,7 +51,7 @@ Claude、ChatGPT、Gemini 選一家，到「AI」頁照三步接上自己的帳�
 
 
 ## 回饋
-壞掉、不好用、想要新功能，都可以說。在程式裡按「回饋」，寫好直接送出，不用帳號。寫的內容只有作者看得到，在「我送過的」可以看處理到哪。
+壞掉、不好用、想要新功能，都可以說。在程式裡按「回饋」，寫好直接送出，不用帳號。可以錄畫面給我看，也可以請 AI 幫你寫。寫的內容只有作者看得到，在「我送過的」看處理到哪、作者回了什麼，也能直接回。
 
 送不出去時，也可以[到 GitHub 寫](https://github.com/zackwu1107/light-guicai/issues/new)。那一頁是公開的，不要寫歌名、場地、人名。
 
