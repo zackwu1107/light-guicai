@@ -4,16 +4,13 @@
 
 
 ## 下載
-- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.3/LightGuicai-0.1.3-mac.dmg)
-- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.3/LightGuicai-0.1.3-win.exe)
+- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.4/LightGuicai-0.1.4-mac.dmg)
+- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.4/LightGuicai-0.1.4-win.exe)
 
 
 ## 更新方法
-這一版還要自己裝一次，**不用先解除安裝**，專案都會在。
-- Windows：雙擊新的安裝檔，會自己蓋掉舊版再打開。
-- Mac：先結束燈控鬼才，把新的拖進「應用程式」，按「取代」。
-
-之後每次進主頁會自己查新版，跳出來介紹改了什麼。按「更新」就會自己到這裡下載、核對、換好、重開。主頁右下角的版本號點開，可以看每一版改了什麼。
+- 已經裝 0.1.3：打開程式，主頁上方會出現「有新版」，按「更新」就會自己下載、核對、換好、重開。
+- 裝的是更舊的版本：下載上面的檔案再裝一次，**不用先解除安裝**，專案都會在。Windows 雙擊安裝檔；Mac 先結束程式，把新的拖進「應用程式」，按「取代」。
 
 ## Mac 第一次安裝
 1. 打開下載的檔案，把「燈控鬼才」拖進「應用程式」
@@ -57,4 +54,5 @@ Claude、ChatGPT、Gemini 選一家，到「AI」頁照三步接上自己的帳�
 那一頁是公開的，不要寫歌名、場地、人名。
 
 這是測試版，目前用來設計和看效果，不會真的送訊號開燈。
+
 
