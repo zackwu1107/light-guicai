@@ -4,8 +4,8 @@
 
 
 ## 下載
-- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.7/LightGuicai-0.1.7-mac.dmg)
-- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.7/LightGuicai-0.1.7-win.exe)
+- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.8/LightGuicai-0.1.8-mac.dmg)
+- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.8/LightGuicai-0.1.8-win.exe)
 
 
 ## 更新方法
@@ -34,7 +34,8 @@
 5. 「燈庫」放說明書加新燈，點開一款燈按「驗證」可以一步一步測；「場景」擺燈和 truss 先模擬
 6. 「輸出」：接網路轉 DMX 的盒子，直接讓燈亮
 7. 要做自己的：按「新專案」，再到「歌曲」加歌
-8. 做好按 Mac ⌘S／Windows Ctrl+S 存成專案檔，可以傳給別人接著做
+8. 想給別人看：在「Time Code 設計」按「輸出影片」，做成影片直接傳
+9. 做好按 Mac ⌘S／Windows Ctrl+S 存成專案檔，可以傳給別人接著做
 
 
 ## AI（可以不用）
