@@ -4,8 +4,8 @@
 
 
 ## 下載
-- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.5/LightGuicai-0.1.5-mac.dmg)
-- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.5/LightGuicai-0.1.5-win.exe)
+- [Mac 版（339 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.6/LightGuicai-0.1.6-mac.dmg)
+- [Windows 版（238 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v0.1.6/LightGuicai-0.1.6-win.exe)
 
 
 ## 更新方法
@@ -32,8 +32,9 @@
 3. 「打開控制台」：點燈、調顏色和亮度、推桿、錄 Cue
 4. 「Time Code 設計」：在時間軸上排燈，拖中間是移動，拖邊邊是拉長縮短，會自動卡在節拍上
 5. 「燈庫」放說明書加新燈，點開一款燈按「驗證」可以一步一步測；「場景」擺燈和 truss 先模擬
-6. 要做自己的：按「新專案」，再到「歌曲」加歌
-7. 做好按 Mac ⌘S／Windows Ctrl+S 存成專案檔，可以傳給別人接著做
+6. 「輸出」：接網路轉 DMX 的盒子，直接讓燈亮
+7. 要做自己的：按「新專案」，再到「歌曲」加歌
+8. 做好按 Mac ⌘S／Windows Ctrl+S 存成專案檔，可以傳給別人接著做
 
 
 ## AI（可以不用）
@@ -53,6 +54,6 @@ Claude、ChatGPT、Gemini 選一家，到「AI」頁照三步接上自己的帳�
 
 那一頁是公開的，不要寫歌名、場地、人名。
 
-這是測試版，目前用來設計和看效果，不會真的送訊號開燈。
+這是測試版。直接送到燈的功能還沒用真燈試過，請先測一顆。
 
 
