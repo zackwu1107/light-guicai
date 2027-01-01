@@ -4,8 +4,8 @@
 
 
 ## 下載
-- [Mac 版（601 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v1.0.0/LightGuicai-1.0.0-mac.dmg)
-- [Windows 版（489 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v1.0.0/LightGuicai-1.0.0-win.exe)
+- [Mac 版（601 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v1.1.0/LightGuicai-1.1.0-mac.dmg)
+- [Windows 版（489 MB）](https://github.com/zackwu1107/light-guicai/releases/download/v1.1.0/LightGuicai-1.1.0-win.exe)
 
 
 ## 更新方法
@@ -33,7 +33,7 @@
 4. 「Time Code 設計」：在時間軸上排燈，拖中間是移動，拖邊邊是拉長縮短，會自動卡在節拍上
 5. 「燈庫」放說明書加新燈，點開一款燈按「驗證」可以一步一步測；「場景」擺燈和 truss 先模擬
 6. 「輸出」：接網路轉 DMX 的盒子，直接讓燈亮
-7. 要做自己的：按「新專案」，再到「歌曲」打歌名、放音檔；有編舞影片、2D 走位也放進去
+7. 要做自己的：按「新專案」，再到「歌曲」打歌名、放音檔；有編舞影片、2D 走位也放進去，抓好走位後跟 AI 說「看這首的編舞影片，照編舞排燈」
 8. 想給別人看：在「Time Code 設計」按「輸出影片」，做成影片直接傳
 9. 和別人一起做：按「工作群」，用 Google 登入
 10. 看到喜歡的燈光：到「想法」頁記下來；別人公開分享的在「分享設計」
